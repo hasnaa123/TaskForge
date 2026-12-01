@@ -49,7 +49,7 @@ TaskForge is being built incrementally, milestone by milestone, as a learning-in
 | # | Milestone | Focus | Status |
 |---|-----------|-------|--------|
 | 0 | Environment & Repo Setup | Git, GitHub Flow, Maven/Angular scaffolding | ✅ Done |
-| 1 | Domain Model | Core Java OOP, encapsulation, records, enums | 🔲 Planned |
+| 1 | Domain Model | Core Java OOP, encapsulation, records, enums | ✅ Done |
 | 2 | In-Memory Engine & DS&A | Collections, Streams, sorting, priority queues | 🔲 Planned |
 | 3 | REST API Skeleton | Spring Boot, controllers, services, DTOs, validation | 🔲 Planned |
 | 4 | Persistence Layer | Spring Data JPA, PostgreSQL, entity relationships | 🔲 Planned |
