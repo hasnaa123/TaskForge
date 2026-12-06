@@ -46,21 +46,21 @@ public class Task {
 
     @Override
     public int hashCode() {
-        return Objects.hash(id);
+        return Objects.hash(this.id);
     }
 
 
     // getters
     public UUID getId() {
-        return id;
+        return this.id;
     }
 
     public String getName() {
-        return name;
+        return this.name;
     }
 
     public TaskPriority getPriority() {
-        return priority;
+        return this.priority;
     }
 
     // setters
